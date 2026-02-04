@@ -33,7 +33,7 @@
     "@radix-ui/react-select": "^2.2.5",
     "@radix-ui/react-slot": "^1.2.3",
     "@radix-ui/react-switch": "^1.2.5",
-    "@reduxjs/toolkit": "^2.8.2",
+    "@reduxjs/toolkit": "^2.11.2",
     "@tanstack/react-table": "^8.21.3",
     "@uiw/codemirror-theme-tokyo-night": "^4.24.1",
     "@uiw/react-codemirror": "^4.24.1",
