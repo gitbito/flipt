@@ -67,7 +67,7 @@ require (
 	github.com/testcontainers/testcontainers-go v0.40.0
 	github.com/tursodatabase/libsql-client-go v0.0.0-20251205113610-b69dd6e475fc
 	github.com/twmb/franz-go v1.20.5
-	github.com/twmb/franz-go/pkg/kadm v1.17.1
+	github.com/twmb/franz-go/pkg/kadm v1.17.2
 	github.com/twmb/franz-go/pkg/sr v1.6.0
 	github.com/twmb/franz-go/plugin/kzap v1.1.2
 	github.com/xeipuuv/gojsonschema v1.2.0
