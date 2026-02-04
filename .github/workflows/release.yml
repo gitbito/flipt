@@ -83,7 +83,7 @@ jobs:
           QUILL_SIGN_PASSWORD: ${{ secrets.QUILL_SIGN_PASSWORD }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: flipt-${{ matrix.name }}
           path: dist/flipt_${{ matrix.name }}_*/flipt
